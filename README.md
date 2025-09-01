@@ -76,3 +76,4 @@ Rahul Kumar
 
 ## 🔗 Live Demo
 [Click here to view the site](https://fit-x-eta.vercel.app/)
+Updated by Sandhyasakth
